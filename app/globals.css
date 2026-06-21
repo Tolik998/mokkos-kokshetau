@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: #FBF6EF;
+    color: #3A2F1F;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .container-pad {
+    @apply px-6 md:px-10 lg:px-16;
+  }
+}
+
+::selection {
+  background-color: #F58635;
+  color: #FBF6EF;
+}
